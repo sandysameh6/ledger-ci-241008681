@@ -1,0 +1,16 @@
+name: Dummy CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  ledger-ci-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dummy check
+        run: echo "CI Pipeline is working!"
+
+
