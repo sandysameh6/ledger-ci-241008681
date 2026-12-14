@@ -69,4 +69,3 @@ for category in "${!cat_tx[@]}"; do
     printf -- "-%s: %s transactions ($%s approved, %s issues) [%s]\n" \
         "$category" "${cat_tx["$category"]}" "$approved" "$issues" "$result"
 done | sort
-
